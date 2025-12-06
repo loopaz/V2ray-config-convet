@@ -1,4 +1,4 @@
-# 🔄 Config Converter Online
+# 🔄 Config Converter
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Version](https://img.shields.io/badge/version-1.0.0-green.svg)
@@ -79,3 +79,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 *Made with ❤️ for the Open Internet.*
+
