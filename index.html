@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Config Converter Online</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- js-yaml for YAML support (Offline) -->
+    <script src="js-yaml.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Config Converter</h1>
+            <p>Convert between various proxy configuration formats offline.</p>
+        </header>
+
+        <main>
+            <div class="converter-box">
+                <div class="input-section">
+                    <div class="controls">
+                        <label for="inputType">Input Type</label>
+                        <select id="inputType">
+                            <option value="manual">Manual / Sharelink</option>
+                            <option value="json">JSON</option>
+                            <option value="yaml">YAML</option>
+                        </select>
+                    </div>
+                    <textarea id="input"
+                        placeholder="Paste your config here (ss://, vmess://, etc. or JSON/YAML)..."></textarea>
+                </div>
+
+                <div class="actions">
+                    <button id="convertBtn">Convert ⬇</button>
+                </div>
+
+                <div class="output-section">
+                    <div class="controls">
+                        <label for="outputType">Output Type</label>
+                        <select id="outputType">
+                            <option value="manual">Manual / Sharelink</option>
+                            <option value="json">JSON</option>
+                            <option value="yaml">YAML</option>
+                        </select>
+                    </div>
+                    <textarea id="output" readonly placeholder="Result will appear here..."></textarea>
+                    <button id="copyBtn" class="secondary-btn">Copy to Clipboard</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Supports: Shadowsocks, VMess, VLESS, Trojan, Hysteria, TUIC, Naive, WireGuard, SSH, and more.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
